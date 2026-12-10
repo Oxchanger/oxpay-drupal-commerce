@@ -1,0 +1,25 @@
+{
+    "name": "oxlabs/commerce_oxpay",
+    "description": "OxPay Crypto Payment Gateway for Drupal Commerce 2/3 (USDT, USDC, TON, SOL, BTC - Non-Custodial or Custodial)",
+    "type": "drupal-module",
+    "version": "1.0.0",
+    "license": "MIT",
+    "homepage": "https://oxwallet.app/oxpay",
+    "authors": [
+        {
+            "name": "OxWallet / OxLabs",
+            "homepage": "https://oxwallet.app"
+        }
+    ],
+    "require": {
+        "php": "^8.1 || ^8.2 || ^8.3",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "drupal/core": "^10.0 || ^11.0",
+        "drupal/commerce": "^2.35 || ^3.0"
+    },
+    "support": {
+        "source": "https://github.com/Oxchanger/oxpay-drupal-commerce",
+        "issues": "https://github.com/Oxchanger/oxpay-drupal-commerce/issues"
+    }
+}

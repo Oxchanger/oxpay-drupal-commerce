@@ -1,0 +1,8 @@
+name: 'OxPay Crypto Payment Gateway'
+type: module
+description: 'Accept USDT (TRC-20, TON, BEP-20, Polygon, Arbitrum, Base, ERC-20), USDC, TON, SOL, and BTC in Drupal Commerce via OxPay / OxWallet (Non-Custodial or Custodial).'
+package: Commerce (contrib)
+core_version_requirement: ^10 || ^11
+dependencies:
+  - commerce:commerce_payment
+  - commerce:commerce_order
