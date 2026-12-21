@@ -89,8 +89,8 @@ class OxPayClient
      */
     public function verifyWebhookSignature(string $rawBody, string $timestamp, string $signature): bool
     {
-        if ($this->webhookSecret === '') {
-            return true;
+        if (trim($this->webhookSecret) === '') {
+            return false;
         }
         if ($timestamp === '' || $signature === '') {
             return false;
